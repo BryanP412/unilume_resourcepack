@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unilume:item/transmutador/transmutador_de_espadas_de_piedra"
+  }
+}

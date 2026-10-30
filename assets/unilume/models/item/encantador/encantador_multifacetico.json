@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unilume:item/encantador/encantador_multifacetico"
+  }
+}

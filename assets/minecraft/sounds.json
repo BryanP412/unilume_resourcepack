@@ -1,0 +1,103 @@
+{
+  "custom.dialogo1": {
+    "sounds": [
+      "minecraft:custom/dialogo1"
+    ]
+  },
+   "custom.dialogo4": {
+    "sounds": [
+      "minecraft:custom/dialogo4"
+    ]
+  },
+  "custom.boss": {
+    "sounds": [
+      "minecraft:custom/boss"
+    ]
+  },
+  "custom.voices": {
+    "sounds": [
+      "minecraft:custom/voices"
+    ]
+  },
+  "custom.violin": {
+    "sounds": [
+      "minecraft:custom/violin"
+    ]
+  },
+  "custom.soul-sister": {
+    "sounds": [
+      "minecraft:custom/soul-sister"
+    ]
+  },
+   "custom.siren": {
+    "sounds": [
+      "minecraft:custom/siren"
+    ]
+  },
+     "custom.door_open": {
+    "sounds": [
+      "minecraft:custom/door_open"
+    ]
+  },
+     "custom.soul-piano": {
+    "sounds": [
+      "minecraft:custom/soul-piano"
+    ]
+  },
+     "custom.blip-ai": {
+    "sounds": [
+      "minecraft:custom/blip-ai"
+    ]
+  },
+     "custom.that_day": {
+    "sounds": [
+      "minecraft:custom/that_day"
+    ]
+  },
+     "custom.blip-one": {
+    "sounds": [
+      "minecraft:custom/blip-one"
+    ]
+  },
+     "custom.modulo-romper": {
+    "sounds": [
+      "minecraft:custom/modulo-romper"
+    ]
+  },
+     "custom.modulo-alma": {
+    "sounds": [
+      "minecraft:custom/modulo-alma"
+    ]
+  },
+  "custom.reverb_voices": {
+    "sounds": [
+      "minecraft:custom/reverb_voices"
+    ]
+  },
+  "custom.reverb_voices_left": {
+    "sounds": [
+      "minecraft:custom/reverb_voices_left"
+    ]
+  },
+  "custom.reverb_voices_right": {
+    "sounds": [
+      "minecraft:custom/reverb_voices_right"
+    ]
+  },
+  "custom.transmutador": {
+    "sounds": [
+      "minecraft:custom/transmutador"
+    ]
+  },
+  "music.menu": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "music/menu/menu1",
+        "stream": true
+      }
+    ]
+  }
+
+  
+}
