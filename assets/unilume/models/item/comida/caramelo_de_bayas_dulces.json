@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unilume:item/comida/caramelo_de_bayas_dulces"
+  }
+}

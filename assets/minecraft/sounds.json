@@ -89,6 +89,11 @@
       "minecraft:custom/transmutador"
     ]
   },
+  "custom.multo_instrumental": {
+    "sounds": [
+      "minecraft:custom/multo_instrumental"
+    ]
+  },
   "music.menu": {
     "replace": true,
     "sounds": [
@@ -101,3 +106,4 @@
 
   
 }
+

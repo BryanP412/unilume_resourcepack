@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unilume:item/comida/turron_de_dona_pepa"
+  }
+}

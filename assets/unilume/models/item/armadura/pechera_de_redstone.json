@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "unilume:item/armadura/pechera_de_redstone"
+  }
+}

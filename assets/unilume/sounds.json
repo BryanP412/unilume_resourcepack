@@ -1,0 +1,12 @@
+{
+  "custom.pistola_disparar": {
+    "sounds": [
+      "unilume:custom/pistola_disparar"
+    ]
+  },
+  "awp_recarga": {
+    "sounds": [
+      "unilume:custom/awp_recarga"
+    ]
+  }
+}
