@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/mobs_armas/granada"
+  },
+  "parent": "minecraft:item/generated"
+}

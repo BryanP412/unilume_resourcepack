@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "unilume:item/rod/cana_afortunada"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "unilume:item/rod/cana_afortunada_cast"
+    },
+    "property": "minecraft:fishing_rod/cast"
+  }
+}

@@ -8,5 +8,45 @@
     "sounds": [
       "unilume:custom/awp_recarga"
     ]
+  },
+  "inyector": {
+    "sounds": [
+      "unilume:custom/inyector"
+    ]
+  },
+  "misil_disparar": {
+    "sounds": [
+      "unilume:custom/misil_disparar"
+    ]
+  },
+  "reward": {
+    "sounds": [
+      "unilume:custom/reward"
+    ]
+  },
+  "caja_abrir": {
+    "sounds": [
+      "unilume:custom/caja_abrir"
+    ]
+  },
+  "molotov_impactar": {
+    "sounds": [
+      "unilume:custom/molotov_impactar"
+    ]
+  },
+  "molotov_lanzar": {
+    "sounds": [
+      "unilume:custom/molotov_lanzar"
+    ]
+  },
+  "granada_activar": {
+    "sounds": [
+      "unilume:custom/granada_activar"
+    ]
+  },
+  "granada_lanzar": {
+    "sounds": [
+      "unilume:custom/granada_lanzar"
+    ]
   }
 }

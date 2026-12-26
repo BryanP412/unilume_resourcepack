@@ -1,6 +1,14 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "unilume:item/rod/cana_de_cobre"
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "unilume:item/rod/cana_de_cobre"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "unilume:item/rod/cana_de_cobre_cast"
+    },
+    "property": "minecraft:fishing_rod/cast"
   }
 }

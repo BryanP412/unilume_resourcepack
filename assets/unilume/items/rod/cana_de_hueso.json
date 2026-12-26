@@ -1,6 +1,14 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "unilume:item/rod/cana_de_hueso"
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "unilume:item/rod/cana_de_hueso"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "unilume:item/rod/cana_de_hueso_cast"
+    },
+    "property": "minecraft:fishing_rod/cast"
   }
 }

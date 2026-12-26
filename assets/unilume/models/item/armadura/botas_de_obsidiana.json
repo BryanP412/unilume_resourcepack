@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/armadura/botas_de_obsidiana"
+  },
+  "parent": "minecraft:item/generated"
+}

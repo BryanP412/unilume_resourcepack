@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/armadura/casco_de_piedra"
+  },
+  "parent": "minecraft:item/generated"
+}

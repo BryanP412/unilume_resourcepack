@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/armadura/pechera_de_miel"
+  },
+  "parent": "minecraft:item/generated"
+}

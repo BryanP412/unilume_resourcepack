@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/flechas/flecha_de_fuego"
+  },
+  "parent": "minecraft:item/generated"
+}

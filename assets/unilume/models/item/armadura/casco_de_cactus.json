@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/armadura/casco_de_cactus"
+  },
+  "parent": "minecraft:item/generated"
+}

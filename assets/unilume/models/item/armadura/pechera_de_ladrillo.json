@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "unilume:item/armadura/pechera_de_ladrillo"
+  },
+  "parent": "minecraft:item/generated"
+}

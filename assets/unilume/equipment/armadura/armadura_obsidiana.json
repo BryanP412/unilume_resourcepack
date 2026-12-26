@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "unilume:armadura/armadura_obsidiana"
+      }
+    ]
+  },
+  "humanoid_baby": [
+    {
+      "texture": "unilume:armadura_obsidiana"
+    }
+  ]
+}

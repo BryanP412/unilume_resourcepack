@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "unilume:item/mobs_armas/awp"
+    "model": "unilume:item/ui/2"
   }
 }
