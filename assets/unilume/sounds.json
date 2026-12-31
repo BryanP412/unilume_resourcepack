@@ -48,5 +48,50 @@
     "sounds": [
       "unilume:custom/granada_lanzar"
     ]
+  },
+  "darksouls": {
+    "sounds": [
+      "unilume:custom/darksouls"
+    ]
+  },
+  "voz_cap1.compatibilidad": {
+    "sounds": [
+      "unilume:voz_cap1/compatibilidad"
+    ]
+  },
+  "voz_cap1.desactivacion": {
+    "sounds": [
+      "unilume:voz_cap1/desactivacion"
+    ]
+  },
+  "voz_cap1.escaneando": {
+    "sounds": [
+      "unilume:voz_cap1/escaneando"
+    ]
+  },
+  "voz_cap1.funcion": {
+    "sounds": [
+      "unilume:voz_cap1/funcion"
+    ]
+  },
+  "voz_cap1.inicializando": {
+    "sounds": [
+      "unilume:voz_cap1/inicializando"
+    ]
+  },
+  "voz_cap1.interfaz": {
+    "sounds": [
+      "unilume:voz_cap1/interfaz"
+    ]
+  },
+  "voz_cap1.nivel_de_seguridad": {
+    "sounds": [
+      "unilume:voz_cap1/nivel_de_seguridad"
+    ]
+  },
+  "voz_cap1.verificando": {
+    "sounds": [
+      "unilume:voz_cap1/verificando"
+    ]
   }
 }

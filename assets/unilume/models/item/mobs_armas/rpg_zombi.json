@@ -1,0 +1,39 @@
+{
+  "parent": "unilume:item/mobs_armas/rpg",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        10,
+        174.27,
+        0
+      ],
+      "translation": [
+        2.2,
+        2.25,
+        6.6
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        10,
+        174.27,
+        0
+      ],
+      "translation": [
+        2.2,
+        2.25,
+        6.6
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    }
+  }
+}

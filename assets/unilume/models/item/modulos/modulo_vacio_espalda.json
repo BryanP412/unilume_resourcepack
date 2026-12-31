@@ -1,0 +1,22 @@
+{
+  "parent": "unilume:item/modulos/modulo_vacio",
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        -17,
+        7
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    }
+  }
+}

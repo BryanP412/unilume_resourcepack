@@ -1,6 +1,19 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "unilume:item/modulos/modulo_de_escape"
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "unilume:item/modulos/modulo_vacio_espalda"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "unilume:item/modulos/modulo_de_escape"
+    }
   }
 }

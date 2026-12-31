@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "unilume:font/flashbang.png",
+      "height": 1536,
+      "ascent": 765,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "glow": "unilume:item/mobs_armas/trazadora",
+    "particle": "#glow"
+  },
+  "elements": [
+    {
+      "from": [
+        7.52,
+        7.52,
+        2
+      ],
+      "to": [
+        8.48,
+        8.48,
+        3.25
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        7.34,
+        7.34,
+        3.25
+      ],
+      "to": [
+        8.66,
+        8.66,
+        7.75
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            8,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        7.5,
+        7.75
+      ],
+      "to": [
+        8.5,
+        8.5,
+        11
+      ],
+      "shade": false,
+      "faces": {
+        "south": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            0,
+            12,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        7.69,
+        7.69,
+        11
+      ],
+      "to": [
+        8.31,
+        8.31,
+        14
+      ],
+      "shade": false,
+      "faces": {
+        "south": {
+          "uv": [
+            12,
+            0,
+            16,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            0,
+            16,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            0,
+            16,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            0,
+            16,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            0,
+            16,
+            16
+          ],
+          "texture": "#glow",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

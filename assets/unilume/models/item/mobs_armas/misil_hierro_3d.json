@@ -1,0 +1,7 @@
+{
+  "parent": "unilume:item/mobs_armas/misil_cobre_3d",
+  "textures": {
+    "skin": "unilume:item/mobs_armas/misil_hierro_3d",
+    "particle": "#skin"
+  }
+}

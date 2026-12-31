@@ -1,0 +1,39 @@
+{
+  "parent": "unilume:item/mobs_armas/pistola",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        10,
+        180,
+        0
+      ],
+      "translation": [
+        0.1,
+        2.4,
+        -2.85
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        10,
+        180,
+        0
+      ],
+      "translation": [
+        0.1,
+        2.4,
+        -2.85
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    }
+  }
+}

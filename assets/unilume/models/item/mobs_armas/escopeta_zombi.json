@@ -1,0 +1,39 @@
+{
+  "parent": "unilume:item/mobs_armas/escopeta",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        10,
+        174,
+        0
+      ],
+      "translation": [
+        1.68,
+        1.83,
+        4.4
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        10,
+        174,
+        0
+      ],
+      "translation": [
+        1.68,
+        1.83,
+        4.4
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    }
+  }
+}

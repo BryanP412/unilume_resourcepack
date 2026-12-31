@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "unilume:item/mobs_armas/misil_cobre"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "unilume:item/mobs_armas/misil_cobre_3d"
+    }
+  }
+}

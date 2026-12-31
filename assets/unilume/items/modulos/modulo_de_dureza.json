@@ -1,6 +1,19 @@
 {
   "model": {
-    "model": "unilume:item/modulos/modulo_de_dureza",
-    "type": "minecraft:model"
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "unilume:item/modulos/modulo_vacio_espalda"
+        }
+      }
+    ],
+    "fallback": {
+      "model": "unilume:item/modulos/modulo_de_dureza",
+      "type": "minecraft:model"
+    }
   }
 }

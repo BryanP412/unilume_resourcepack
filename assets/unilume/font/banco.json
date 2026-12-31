@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "unilume:item/ui/banco.png",
+      "height": 54,
+      "ascent": 7,
+      "chars": [
+        "\ue010"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "unilume:item/ui/banco_cifras.png",
+      "height": 11,
+      "ascent": 11,
+      "chars": [
+        "0123456789."
+      ]
+    }
+  ]
+}

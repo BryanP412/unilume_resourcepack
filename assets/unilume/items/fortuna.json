@@ -1,0 +1,2590 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "unilume:item/fortuna/cabinet"
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 0,
+        "cases": [
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/tier1"
+            }
+          },
+          {
+            "when": "10",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/tier10"
+            }
+          },
+          {
+            "when": "100",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/tier100"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "unilume:item/fortuna/tier1"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 1,
+        "cases": [
+          {
+            "when": "0",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_0"
+            }
+          },
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_1"
+            }
+          },
+          {
+            "when": "2",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_2"
+            }
+          },
+          {
+            "when": "3",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_3"
+            }
+          },
+          {
+            "when": "4",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_4"
+            }
+          },
+          {
+            "when": "5",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_5"
+            }
+          },
+          {
+            "when": "6",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_6"
+            }
+          },
+          {
+            "when": "7",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_7"
+            }
+          },
+          {
+            "when": "8",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_8"
+            }
+          },
+          {
+            "when": "9",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_9"
+            }
+          },
+          {
+            "when": "10",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_10"
+            }
+          },
+          {
+            "when": "11",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_11"
+            }
+          },
+          {
+            "when": "12",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_12"
+            }
+          },
+          {
+            "when": "13",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_13"
+            }
+          },
+          {
+            "when": "70",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_70"
+            }
+          },
+          {
+            "when": "15",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_15"
+            }
+          },
+          {
+            "when": "71",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_71"
+            }
+          },
+          {
+            "when": "16",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_16"
+            }
+          },
+          {
+            "when": "72",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_72"
+            }
+          },
+          {
+            "when": "17",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_17"
+            }
+          },
+          {
+            "when": "73",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_73"
+            }
+          },
+          {
+            "when": "74",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_74"
+            }
+          },
+          {
+            "when": "19",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_19"
+            }
+          },
+          {
+            "when": "75",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_75"
+            }
+          },
+          {
+            "when": "20",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_20"
+            }
+          },
+          {
+            "when": "76",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_76"
+            }
+          },
+          {
+            "when": "21",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_21"
+            }
+          },
+          {
+            "when": "77",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_77"
+            }
+          },
+          {
+            "when": "78",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_78"
+            }
+          },
+          {
+            "when": "23",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_23"
+            }
+          },
+          {
+            "when": "79",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_79"
+            }
+          },
+          {
+            "when": "24",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_24"
+            }
+          },
+          {
+            "when": "80",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_80"
+            }
+          },
+          {
+            "when": "25",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_25"
+            }
+          },
+          {
+            "when": "81",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_81"
+            }
+          },
+          {
+            "when": "82",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_82"
+            }
+          },
+          {
+            "when": "27",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_27"
+            }
+          },
+          {
+            "when": "83",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_83"
+            }
+          },
+          {
+            "when": "28",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_28"
+            }
+          },
+          {
+            "when": "84",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_84"
+            }
+          },
+          {
+            "when": "29",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_29"
+            }
+          },
+          {
+            "when": "85",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_85"
+            }
+          },
+          {
+            "when": "86",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_86"
+            }
+          },
+          {
+            "when": "31",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_31"
+            }
+          },
+          {
+            "when": "87",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_87"
+            }
+          },
+          {
+            "when": "32",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_32"
+            }
+          },
+          {
+            "when": "88",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_88"
+            }
+          },
+          {
+            "when": "33",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_33"
+            }
+          },
+          {
+            "when": "89",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_89"
+            }
+          },
+          {
+            "when": "90",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_90"
+            }
+          },
+          {
+            "when": "35",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_35"
+            }
+          },
+          {
+            "when": "91",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_91"
+            }
+          },
+          {
+            "when": "36",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_36"
+            }
+          },
+          {
+            "when": "92",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_92"
+            }
+          },
+          {
+            "when": "37",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_37"
+            }
+          },
+          {
+            "when": "93",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_93"
+            }
+          },
+          {
+            "when": "94",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_94"
+            }
+          },
+          {
+            "when": "39",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_39"
+            }
+          },
+          {
+            "when": "95",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_95"
+            }
+          },
+          {
+            "when": "40",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_40"
+            }
+          },
+          {
+            "when": "96",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_96"
+            }
+          },
+          {
+            "when": "41",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_41"
+            }
+          },
+          {
+            "when": "97",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_97"
+            }
+          },
+          {
+            "when": "98",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_98"
+            }
+          },
+          {
+            "when": "43",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_43"
+            }
+          },
+          {
+            "when": "99",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_99"
+            }
+          },
+          {
+            "when": "44",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_44"
+            }
+          },
+          {
+            "when": "100",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_100"
+            }
+          },
+          {
+            "when": "45",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_45"
+            }
+          },
+          {
+            "when": "101",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_101"
+            }
+          },
+          {
+            "when": "102",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_102"
+            }
+          },
+          {
+            "when": "47",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_47"
+            }
+          },
+          {
+            "when": "103",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_103"
+            }
+          },
+          {
+            "when": "48",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_48"
+            }
+          },
+          {
+            "when": "104",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_104"
+            }
+          },
+          {
+            "when": "49",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_49"
+            }
+          },
+          {
+            "when": "105",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_105"
+            }
+          },
+          {
+            "when": "106",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_106"
+            }
+          },
+          {
+            "when": "51",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_51"
+            }
+          },
+          {
+            "when": "107",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_107"
+            }
+          },
+          {
+            "when": "52",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_52"
+            }
+          },
+          {
+            "when": "108",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_108"
+            }
+          },
+          {
+            "when": "53",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_53"
+            }
+          },
+          {
+            "when": "109",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_109"
+            }
+          },
+          {
+            "when": "110",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_110"
+            }
+          },
+          {
+            "when": "55",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_55"
+            }
+          },
+          {
+            "when": "111",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_111"
+            }
+          },
+          {
+            "when": "56",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_56"
+            }
+          },
+          {
+            "when": "112",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_112"
+            }
+          },
+          {
+            "when": "57",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_57"
+            }
+          },
+          {
+            "when": "113",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_113"
+            }
+          },
+          {
+            "when": "114",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_114"
+            }
+          },
+          {
+            "when": "59",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_59"
+            }
+          },
+          {
+            "when": "115",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_115"
+            }
+          },
+          {
+            "when": "60",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_60"
+            }
+          },
+          {
+            "when": "116",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_116"
+            }
+          },
+          {
+            "when": "61",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_61"
+            }
+          },
+          {
+            "when": "117",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_117"
+            }
+          },
+          {
+            "when": "118",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_118"
+            }
+          },
+          {
+            "when": "63",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_63"
+            }
+          },
+          {
+            "when": "119",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_119"
+            }
+          },
+          {
+            "when": "64",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_64"
+            }
+          },
+          {
+            "when": "120",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_120"
+            }
+          },
+          {
+            "when": "65",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_65"
+            }
+          },
+          {
+            "when": "121",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_121"
+            }
+          },
+          {
+            "when": "122",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_122"
+            }
+          },
+          {
+            "when": "67",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_67"
+            }
+          },
+          {
+            "when": "123",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_123"
+            }
+          },
+          {
+            "when": "68",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_68"
+            }
+          },
+          {
+            "when": "124",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_124"
+            }
+          },
+          {
+            "when": "69",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_69"
+            }
+          },
+          {
+            "when": "125",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r0_125"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "unilume:item/fortuna/r0_0"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 2,
+        "cases": [
+          {
+            "when": "0",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_0"
+            }
+          },
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_1"
+            }
+          },
+          {
+            "when": "2",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_2"
+            }
+          },
+          {
+            "when": "3",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_3"
+            }
+          },
+          {
+            "when": "4",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_4"
+            }
+          },
+          {
+            "when": "5",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_5"
+            }
+          },
+          {
+            "when": "6",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_6"
+            }
+          },
+          {
+            "when": "7",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_7"
+            }
+          },
+          {
+            "when": "8",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_8"
+            }
+          },
+          {
+            "when": "9",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_9"
+            }
+          },
+          {
+            "when": "10",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_10"
+            }
+          },
+          {
+            "when": "11",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_11"
+            }
+          },
+          {
+            "when": "12",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_12"
+            }
+          },
+          {
+            "when": "13",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_13"
+            }
+          },
+          {
+            "when": "70",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_70"
+            }
+          },
+          {
+            "when": "15",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_15"
+            }
+          },
+          {
+            "when": "71",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_71"
+            }
+          },
+          {
+            "when": "16",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_16"
+            }
+          },
+          {
+            "when": "72",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_72"
+            }
+          },
+          {
+            "when": "17",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_17"
+            }
+          },
+          {
+            "when": "73",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_73"
+            }
+          },
+          {
+            "when": "74",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_74"
+            }
+          },
+          {
+            "when": "19",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_19"
+            }
+          },
+          {
+            "when": "75",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_75"
+            }
+          },
+          {
+            "when": "20",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_20"
+            }
+          },
+          {
+            "when": "76",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_76"
+            }
+          },
+          {
+            "when": "21",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_21"
+            }
+          },
+          {
+            "when": "77",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_77"
+            }
+          },
+          {
+            "when": "78",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_78"
+            }
+          },
+          {
+            "when": "23",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_23"
+            }
+          },
+          {
+            "when": "79",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_79"
+            }
+          },
+          {
+            "when": "24",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_24"
+            }
+          },
+          {
+            "when": "80",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_80"
+            }
+          },
+          {
+            "when": "25",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_25"
+            }
+          },
+          {
+            "when": "81",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_81"
+            }
+          },
+          {
+            "when": "82",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_82"
+            }
+          },
+          {
+            "when": "27",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_27"
+            }
+          },
+          {
+            "when": "83",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_83"
+            }
+          },
+          {
+            "when": "28",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_28"
+            }
+          },
+          {
+            "when": "84",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_84"
+            }
+          },
+          {
+            "when": "29",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_29"
+            }
+          },
+          {
+            "when": "85",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_85"
+            }
+          },
+          {
+            "when": "86",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_86"
+            }
+          },
+          {
+            "when": "31",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_31"
+            }
+          },
+          {
+            "when": "87",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_87"
+            }
+          },
+          {
+            "when": "32",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_32"
+            }
+          },
+          {
+            "when": "88",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_88"
+            }
+          },
+          {
+            "when": "33",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_33"
+            }
+          },
+          {
+            "when": "89",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_89"
+            }
+          },
+          {
+            "when": "90",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_90"
+            }
+          },
+          {
+            "when": "35",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_35"
+            }
+          },
+          {
+            "when": "91",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_91"
+            }
+          },
+          {
+            "when": "36",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_36"
+            }
+          },
+          {
+            "when": "92",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_92"
+            }
+          },
+          {
+            "when": "37",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_37"
+            }
+          },
+          {
+            "when": "93",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_93"
+            }
+          },
+          {
+            "when": "94",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_94"
+            }
+          },
+          {
+            "when": "39",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_39"
+            }
+          },
+          {
+            "when": "95",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_95"
+            }
+          },
+          {
+            "when": "40",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_40"
+            }
+          },
+          {
+            "when": "96",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_96"
+            }
+          },
+          {
+            "when": "41",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_41"
+            }
+          },
+          {
+            "when": "97",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_97"
+            }
+          },
+          {
+            "when": "98",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_98"
+            }
+          },
+          {
+            "when": "43",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_43"
+            }
+          },
+          {
+            "when": "99",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_99"
+            }
+          },
+          {
+            "when": "44",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_44"
+            }
+          },
+          {
+            "when": "100",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_100"
+            }
+          },
+          {
+            "when": "45",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_45"
+            }
+          },
+          {
+            "when": "101",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_101"
+            }
+          },
+          {
+            "when": "102",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_102"
+            }
+          },
+          {
+            "when": "47",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_47"
+            }
+          },
+          {
+            "when": "103",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_103"
+            }
+          },
+          {
+            "when": "48",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_48"
+            }
+          },
+          {
+            "when": "104",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_104"
+            }
+          },
+          {
+            "when": "49",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_49"
+            }
+          },
+          {
+            "when": "105",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_105"
+            }
+          },
+          {
+            "when": "106",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_106"
+            }
+          },
+          {
+            "when": "51",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_51"
+            }
+          },
+          {
+            "when": "107",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_107"
+            }
+          },
+          {
+            "when": "52",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_52"
+            }
+          },
+          {
+            "when": "108",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_108"
+            }
+          },
+          {
+            "when": "53",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_53"
+            }
+          },
+          {
+            "when": "109",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_109"
+            }
+          },
+          {
+            "when": "110",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_110"
+            }
+          },
+          {
+            "when": "55",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_55"
+            }
+          },
+          {
+            "when": "111",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_111"
+            }
+          },
+          {
+            "when": "56",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_56"
+            }
+          },
+          {
+            "when": "112",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_112"
+            }
+          },
+          {
+            "when": "57",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_57"
+            }
+          },
+          {
+            "when": "113",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_113"
+            }
+          },
+          {
+            "when": "114",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_114"
+            }
+          },
+          {
+            "when": "59",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_59"
+            }
+          },
+          {
+            "when": "115",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_115"
+            }
+          },
+          {
+            "when": "60",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_60"
+            }
+          },
+          {
+            "when": "116",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_116"
+            }
+          },
+          {
+            "when": "61",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_61"
+            }
+          },
+          {
+            "when": "117",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_117"
+            }
+          },
+          {
+            "when": "118",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_118"
+            }
+          },
+          {
+            "when": "63",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_63"
+            }
+          },
+          {
+            "when": "119",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_119"
+            }
+          },
+          {
+            "when": "64",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_64"
+            }
+          },
+          {
+            "when": "120",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_120"
+            }
+          },
+          {
+            "when": "65",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_65"
+            }
+          },
+          {
+            "when": "121",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_121"
+            }
+          },
+          {
+            "when": "122",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_122"
+            }
+          },
+          {
+            "when": "67",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_67"
+            }
+          },
+          {
+            "when": "123",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_123"
+            }
+          },
+          {
+            "when": "68",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_68"
+            }
+          },
+          {
+            "when": "124",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_124"
+            }
+          },
+          {
+            "when": "69",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_69"
+            }
+          },
+          {
+            "when": "125",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r1_125"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "unilume:item/fortuna/r1_0"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 3,
+        "cases": [
+          {
+            "when": "0",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_0"
+            }
+          },
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_1"
+            }
+          },
+          {
+            "when": "2",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_2"
+            }
+          },
+          {
+            "when": "3",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_3"
+            }
+          },
+          {
+            "when": "4",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_4"
+            }
+          },
+          {
+            "when": "5",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_5"
+            }
+          },
+          {
+            "when": "6",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_6"
+            }
+          },
+          {
+            "when": "7",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_7"
+            }
+          },
+          {
+            "when": "8",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_8"
+            }
+          },
+          {
+            "when": "9",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_9"
+            }
+          },
+          {
+            "when": "10",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_10"
+            }
+          },
+          {
+            "when": "11",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_11"
+            }
+          },
+          {
+            "when": "12",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_12"
+            }
+          },
+          {
+            "when": "13",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_13"
+            }
+          },
+          {
+            "when": "70",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_70"
+            }
+          },
+          {
+            "when": "15",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_15"
+            }
+          },
+          {
+            "when": "71",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_71"
+            }
+          },
+          {
+            "when": "16",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_16"
+            }
+          },
+          {
+            "when": "72",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_72"
+            }
+          },
+          {
+            "when": "17",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_17"
+            }
+          },
+          {
+            "when": "73",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_73"
+            }
+          },
+          {
+            "when": "74",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_74"
+            }
+          },
+          {
+            "when": "19",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_19"
+            }
+          },
+          {
+            "when": "75",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_75"
+            }
+          },
+          {
+            "when": "20",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_20"
+            }
+          },
+          {
+            "when": "76",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_76"
+            }
+          },
+          {
+            "when": "21",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_21"
+            }
+          },
+          {
+            "when": "77",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_77"
+            }
+          },
+          {
+            "when": "78",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_78"
+            }
+          },
+          {
+            "when": "23",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_23"
+            }
+          },
+          {
+            "when": "79",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_79"
+            }
+          },
+          {
+            "when": "24",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_24"
+            }
+          },
+          {
+            "when": "80",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_80"
+            }
+          },
+          {
+            "when": "25",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_25"
+            }
+          },
+          {
+            "when": "81",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_81"
+            }
+          },
+          {
+            "when": "82",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_82"
+            }
+          },
+          {
+            "when": "27",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_27"
+            }
+          },
+          {
+            "when": "83",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_83"
+            }
+          },
+          {
+            "when": "28",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_28"
+            }
+          },
+          {
+            "when": "84",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_84"
+            }
+          },
+          {
+            "when": "29",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_29"
+            }
+          },
+          {
+            "when": "85",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_85"
+            }
+          },
+          {
+            "when": "86",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_86"
+            }
+          },
+          {
+            "when": "31",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_31"
+            }
+          },
+          {
+            "when": "87",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_87"
+            }
+          },
+          {
+            "when": "32",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_32"
+            }
+          },
+          {
+            "when": "88",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_88"
+            }
+          },
+          {
+            "when": "33",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_33"
+            }
+          },
+          {
+            "when": "89",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_89"
+            }
+          },
+          {
+            "when": "90",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_90"
+            }
+          },
+          {
+            "when": "35",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_35"
+            }
+          },
+          {
+            "when": "91",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_91"
+            }
+          },
+          {
+            "when": "36",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_36"
+            }
+          },
+          {
+            "when": "92",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_92"
+            }
+          },
+          {
+            "when": "37",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_37"
+            }
+          },
+          {
+            "when": "93",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_93"
+            }
+          },
+          {
+            "when": "94",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_94"
+            }
+          },
+          {
+            "when": "39",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_39"
+            }
+          },
+          {
+            "when": "95",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_95"
+            }
+          },
+          {
+            "when": "40",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_40"
+            }
+          },
+          {
+            "when": "96",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_96"
+            }
+          },
+          {
+            "when": "41",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_41"
+            }
+          },
+          {
+            "when": "97",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_97"
+            }
+          },
+          {
+            "when": "98",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_98"
+            }
+          },
+          {
+            "when": "43",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_43"
+            }
+          },
+          {
+            "when": "99",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_99"
+            }
+          },
+          {
+            "when": "44",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_44"
+            }
+          },
+          {
+            "when": "100",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_100"
+            }
+          },
+          {
+            "when": "45",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_45"
+            }
+          },
+          {
+            "when": "101",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_101"
+            }
+          },
+          {
+            "when": "102",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_102"
+            }
+          },
+          {
+            "when": "47",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_47"
+            }
+          },
+          {
+            "when": "103",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_103"
+            }
+          },
+          {
+            "when": "48",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_48"
+            }
+          },
+          {
+            "when": "104",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_104"
+            }
+          },
+          {
+            "when": "49",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_49"
+            }
+          },
+          {
+            "when": "105",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_105"
+            }
+          },
+          {
+            "when": "106",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_106"
+            }
+          },
+          {
+            "when": "51",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_51"
+            }
+          },
+          {
+            "when": "107",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_107"
+            }
+          },
+          {
+            "when": "52",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_52"
+            }
+          },
+          {
+            "when": "108",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_108"
+            }
+          },
+          {
+            "when": "53",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_53"
+            }
+          },
+          {
+            "when": "109",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_109"
+            }
+          },
+          {
+            "when": "110",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_110"
+            }
+          },
+          {
+            "when": "55",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_55"
+            }
+          },
+          {
+            "when": "111",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_111"
+            }
+          },
+          {
+            "when": "56",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_56"
+            }
+          },
+          {
+            "when": "112",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_112"
+            }
+          },
+          {
+            "when": "57",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_57"
+            }
+          },
+          {
+            "when": "113",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_113"
+            }
+          },
+          {
+            "when": "114",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_114"
+            }
+          },
+          {
+            "when": "59",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_59"
+            }
+          },
+          {
+            "when": "115",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_115"
+            }
+          },
+          {
+            "when": "60",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_60"
+            }
+          },
+          {
+            "when": "116",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_116"
+            }
+          },
+          {
+            "when": "61",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_61"
+            }
+          },
+          {
+            "when": "117",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_117"
+            }
+          },
+          {
+            "when": "118",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_118"
+            }
+          },
+          {
+            "when": "63",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_63"
+            }
+          },
+          {
+            "when": "119",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_119"
+            }
+          },
+          {
+            "when": "64",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_64"
+            }
+          },
+          {
+            "when": "120",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_120"
+            }
+          },
+          {
+            "when": "65",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_65"
+            }
+          },
+          {
+            "when": "121",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_121"
+            }
+          },
+          {
+            "when": "122",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_122"
+            }
+          },
+          {
+            "when": "67",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_67"
+            }
+          },
+          {
+            "when": "123",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_123"
+            }
+          },
+          {
+            "when": "68",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_68"
+            }
+          },
+          {
+            "when": "124",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_124"
+            }
+          },
+          {
+            "when": "69",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_69"
+            }
+          },
+          {
+            "when": "125",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/r2_125"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "unilume:item/fortuna/r2_0"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 4,
+        "cases": [
+          {
+            "when": "0",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever0"
+            }
+          },
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever1"
+            }
+          },
+          {
+            "when": "2",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever2"
+            }
+          },
+          {
+            "when": "3",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever3"
+            }
+          },
+          {
+            "when": "4",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever4"
+            }
+          },
+          {
+            "when": "5",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever5"
+            }
+          },
+          {
+            "when": "6",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever6"
+            }
+          },
+          {
+            "when": "7",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever7"
+            }
+          },
+          {
+            "when": "8",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever8"
+            }
+          },
+          {
+            "when": "9",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever9"
+            }
+          },
+          {
+            "when": "10",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever10"
+            }
+          },
+          {
+            "when": "11",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever11"
+            }
+          },
+          {
+            "when": "12",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/lever12"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "unilume:item/fortuna/lever0"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:custom_model_data",
+        "index": 5,
+        "cases": [
+          {
+            "when": "idle",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_idle"
+            }
+          },
+          {
+            "when": "red",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_red"
+            }
+          },
+          {
+            "when": "gold",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_gold"
+            }
+          },
+          {
+            "when": "green",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_green"
+            }
+          },
+          {
+            "when": "blue",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_blue"
+            }
+          },
+          {
+            "when": "purple",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_purple"
+            }
+          },
+          {
+            "when": "white",
+            "model": {
+              "type": "minecraft:model",
+              "model": "unilume:item/fortuna/light_white"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "unilume:item/fortuna/light_idle"
+        }
+      }
+    ]
+  }
+}

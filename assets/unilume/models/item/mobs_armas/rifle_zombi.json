@@ -1,0 +1,39 @@
+{
+  "parent": "unilume:item/mobs_armas/rifle_francotirador",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        10,
+        174.27,
+        0
+      ],
+      "translation": [
+        1.75,
+        1.9,
+        5.1
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        10,
+        174.27,
+        0
+      ],
+      "translation": [
+        1.75,
+        1.9,
+        5.1
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    }
+  }
+}
